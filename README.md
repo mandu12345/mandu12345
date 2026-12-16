@@ -10,7 +10,7 @@
 
 ## 🔎 How I Work
 
-**🔍 발견 (Observe) → 💭 검토 (Examine) → 🛠️ 개선 (Improve)**
+**발견 (Observe) → 검토 (Examine) → 개선 (Improve)**
 
 당연하게 여겨지는 것에 질문을 던지고, 직접 확인한 내용을 바탕으로 개선점을 찾아갑니다.
 
@@ -80,6 +80,6 @@ GPS 기반 스터디 그룹 추천 및 관리 서비스
 
 ## 📬 Contact
 
-📧 **Email:** [jisu0303009@gmail.com](mailto:jisu0303009@gmail.com)
+📧 **Email:** [jisu0303009@gmail.com](mailto:jisu030309@gmail.com)
 
 🔗 **GitHub:** [mandu12345](https://github.com/mandu12345)
